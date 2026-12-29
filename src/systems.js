@@ -19,6 +19,7 @@ import * as mouse_guard from "./systems/mouseguard.js";
 import * as scum_and_villainy from "./systems/scum-and-villainy.js";
 import * as slugblaster from "./systems/slugblaster.js";
 import * as swade from "./systems/swade.js";
+import * as witcher_death_march from "./systems/witcher-ttrpg-death-march.js";
 
 import { MODULE_ID, applyBabeleDefaults, warnBabeleMissing } from "#helpers";
 
@@ -45,6 +46,7 @@ const systemModules = {
   "scum-and-villainy": scum_and_villainy,
   "slugblaster": slugblaster,
   "swade": swade,
+  "witcher-ttrpg-death-march": witcher_death_march,
 };
 
 function getSystemModule() {
