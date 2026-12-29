@@ -1,0 +1,75 @@
+{
+  "Actor": {
+    "tokenName": "prototypeToken.name",
+    "height": "system.descriptors.height",
+    "weight": "system.descriptors.weight",
+    "environment": "system.descriptors.environment",
+    "intelligence": "system.descriptors.intelligence",
+    "organization": "system.descriptors.organization",
+    "notes": "system.notes",
+    "attacks": {
+      "path": "system.combat.attacks",
+      "converter": "structured",
+      "cardinality": "many",
+      "keys": [
+        "name"
+      ],
+      "mapping": {
+        "name": "name",
+        "effect": "effect"
+      }
+    },
+    "vulnerabilities": {
+      "path": "system.combat.vulnerabilities",
+      "converter": "structured",
+      "cardinality": "many",
+      "keys": [
+        "name"
+      ],
+      "mapping": {
+        "name": "name",
+        "note": "note"
+      }
+    },
+    "specialAbilities": {
+      "path": "system.combat.specialAbilities",
+      "converter": "structured",
+      "cardinality": "many",
+      "keys": [
+        "name"
+      ],
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    },
+    "spells": {
+      "path": "system.combat.spells",
+      "converter": "structured",
+      "cardinality": "many",
+      "keys": [
+        "name"
+      ],
+      "mapping": {
+        "name": "name"
+      }
+    },
+    "knowledge": {
+      "path": "system.knowledge",
+      "converter": "structured",
+      "cardinality": "many",
+      "keys": [
+        "label"
+      ],
+      "mapping": {
+        "label": "label",
+        "text": "text"
+      }
+    }
+  },
+  "Item": {
+    "description": "system.description",
+    "weaponEffects": "system.effects",
+    "forageLocation": "system.forageLocation"
+  }
+}
